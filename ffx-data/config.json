@@ -29,64 +29,64 @@
           "price": 790
         },
         {
-          "label": "25 Diamond",
-          "name": "25 Diamond",
-          "price": 22
+          "label": "3100 Diamond",
+          "name": "3100 Diamond",
+          "price": 300
         },
         {
-          "label": "50 Diamond",
-          "name": "50 Diamond",
-          "price": 36
+          "label": "8500 Diamond",
+          "name": "8500 Diamond",
+          "price": 500
         },
         {
-          "label": "115 Diamond",
-          "name": "115 Diamond",
-          "price": 79
+          "label": "15500 Diamond",
+          "name": "15500 Diamond",
+          "price": 750
         },
         {
-          "label": "240 Diamond",
-          "name": "240 Diamond",
-          "price": 158
+          "label": "22000 Diamond",
+          "name": "22000 Diamond",
+          "price": 1000
         },
         {
-          "label": "355 Diamond",
-          "name": "355 Diamond",
-          "price": 237
+          "label": "28000 Diamond",
+          "name": "28000 Diamond",
+          "price": 12000
         },
         {
-          "label": "480 Diamond",
-          "name": "480 Diamond",
-          "price": 316
+          "label": "37000 Diamond",
+          "name": "37000 Diamond",
+          "price": 1500
         },
         {
-          "label": "610 Diamond",
-          "name": "610 Diamond",
-          "price": 400
+          "label": "53000 Diamond",
+          "name": "53000 Diamond",
+          "price": 2000
         },
         {
-          "label": "850 Diamond",
-          "name": "850 Diamond",
-          "price": 558
+          "label": "68000 Diamond",
+          "name": "68000 Diamond",
+          "price": 2500
         },
         {
-          "label": "1240 Diamond",
-          "name": "1240 Diamond",
-          "price": 800
+          "label": "81000 Diamond",
+          "name": "81000 Diamond",
+          "price": 3000
         },
         {
-          "label": "2530 Diamond",
-          "name": "2530 Diamond",
-          "price": 1610
+          "label": "113000 Diamond",
+          "name": "113000 Diamond",
+          "price": 3800
         },
         {
-          "label": "5060 Diamond",
-          "name": "5060 Diamond",
-          "price": 3220
+          "label": "150000 Diamond",
+          "name": "150000 Diamond",
+          "price": 4900
         },
         {
-          "label": "10120 Diamond",
-          "name": "10120 Diamond",
-          "price": 6440
+          "label": "210000 Diamond",
+          "name": "210000 Diamond",
+          "price": 5700
         }
       ],
       "rules": [
