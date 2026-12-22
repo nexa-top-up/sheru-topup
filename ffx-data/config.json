@@ -115,6 +115,15 @@
           "price": 1800
         }
       ]
+    },
+    "lu": {
+      "packages": [
+        {
+          "label": "Level Up Pass \" Stock Out \"",
+          "name": "Level Up Pass \" Stock Out \"",
+          "price": 0
+        }
+      ]
     }
   },
   "texts": {
