@@ -16,6 +16,7 @@
   },
   "prod": {
     "uid": {
+      "pill": "৫ মিনিটে টপআপ",
       "packages": [
         {
           "label": "WEEKLY",
