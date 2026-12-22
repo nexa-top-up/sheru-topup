@@ -124,6 +124,45 @@
           "price": 0
         }
       ]
+    },
+    "wm": {
+      "packages": [
+        {
+          "label": "30X WEEKLY",
+          "name": "30X WEEKLY",
+          "price": 500
+        },
+        {
+          "label": "50X WEEKLY",
+          "name": "50X WEEKLY",
+          "price": 750
+        },
+        {
+          "label": "100X WEEKLY",
+          "name": "100X WEEKLY",
+          "price": 1500
+        },
+        {
+          "label": "5X MONTHLY",
+          "name": "5X MONTHLY",
+          "price": 1000
+        },
+        {
+          "label": "10X MONTHLY",
+          "name": "10X MONTHLY",
+          "price": 2000
+        },
+        {
+          "label": "30X WEEKLY+5X MONTHLY",
+          "name": "30X WEEKLY+5X MONTHLY",
+          "price": 1450
+        },
+        {
+          "label": "50X WEEKLY+10X MONTHLY",
+          "name": "50X WEEKLY+10X MONTHLY",
+          "price": 2700
+        }
+      ]
     }
   },
   "texts": {
