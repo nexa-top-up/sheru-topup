@@ -15,6 +15,25 @@
     "pop": "img-pop-1797905677207.jpg"
   },
   "prod": {
+    "ff": {
+      "packages": [
+        {
+          "label": "3000 FF LIKE- 15 দিন এ পাবেন",
+          "name": "3000 FF LIKE",
+          "price": 450
+        },
+        {
+          "label": "6000 FF LIKE- 30 দিন এ পাবেন",
+          "name": "6000 FF LIKE",
+          "price": 900
+        },
+        {
+          "label": "12000 FF LIKE- 60 দিন এ পাবেন",
+          "name": "12000 FF LIKE",
+          "price": 1800
+        }
+      ]
+    },
     "uid": {
       "pill": "৫ মিনিটে টপআপ",
       "packages": [
@@ -97,34 +116,6 @@
         "যেকোনো সমস্যায় অর্ডারের স্ক্রিনশট সহ টেলিগ্রামে যোগাযোগ করুন।"
       ]
     },
-    "ff": {
-      "packages": [
-        {
-          "label": "3000 FF LIKE- 15 দিন এ পাবেন",
-          "name": "3000 FF LIKE",
-          "price": 450
-        },
-        {
-          "label": "6000 FF LIKE- 30 দিন এ পাবেন",
-          "name": "6000 FF LIKE",
-          "price": 900
-        },
-        {
-          "label": "12000 FF LIKE- 60 দিন এ পাবেন",
-          "name": "12000 FF LIKE",
-          "price": 1800
-        }
-      ]
-    },
-    "lu": {
-      "packages": [
-        {
-          "label": "Level Up Pass \" Stock Out \"",
-          "name": "Level Up Pass \" Stock Out \"",
-          "price": 0
-        }
-      ]
-    },
     "wm": {
       "packages": [
         {
@@ -169,6 +160,39 @@
         "টপআপ সম্পন্ন হতে সাধারণত 2 মিনিট থেকে কয়েক মিনিট সময় লাগতে পারে। কারণ এটা কাডিং টপ আপ নরমাল টপ আপ না যে সাথে সাথে পেয়ে যাবেন।",
         "একবার অর্ডার সাবমিট করার পর বাতিল বা রিফান্ড করা হয় না।",
         "যেকোনো সমস্যায় অর্ডারের স্ক্রিনশট সহ টেলিগ্রামে যোগাযোগ করুন।"
+      ]
+    },
+    "lu": {
+      "packages": [
+        {
+          "label": "Level Up Pass \" Stock Out \"",
+          "name": "Level Up Pass \" Stock Out \"",
+          "price": 0
+        }
+      ]
+    },
+    "wl": {
+      "packages": [
+        {
+          "label": "100X Weekly Lite",
+          "name": "100X Weekly Lite",
+          "price": 400
+        },
+        {
+          "label": "200X Weekly Lite",
+          "name": "200X Weekly Lite",
+          "price": 800
+        },
+        {
+          "label": "300X Weekly Lite",
+          "name": "300X Weekly Lite",
+          "price": 1200
+        },
+        {
+          "label": "500X Weekly Lite",
+          "name": "500X Weekly Lite",
+          "price": 2000
+        }
       ]
     }
   },
